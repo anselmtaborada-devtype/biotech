@@ -219,8 +219,17 @@ header {
 .member-card p {
     color: #64748b;
 }
-
-
+img {
+    width: 100%;
+    max-width: 300px;           
+    aspect-ratio: 1 / 1;         
+    height: auto;
+    object-fit: cover;           
+    object-position: center top; 
+    border-radius: 50%;         
+    display: block;
+    margin: 0 auto 16px;        
+}
 .table-container {
     width: 100%;
     overflow-x: auto;
@@ -374,8 +383,6 @@ header {
     font-weight: bold;
     color: #073b4c;
 }
-
-
 .references-list {
     max-width: 900px;
     margin: 25px auto 0;
@@ -521,4 +528,3 @@ footer p {
         padding: 18px;
     }
 }
-
